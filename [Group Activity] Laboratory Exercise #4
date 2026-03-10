@@ -1,0 +1,36 @@
+# Integer numbers
+a = 10
+b = 3
+
+print("INTEGER OPERATIONS")
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+print("Modulus:", a % b)
+print("Exponent:", a ** b)
+
+# Float numbers
+x = 5.5
+y = 2.0
+
+print("\nFLOAT OPERATIONS")
+print("Addition:", x + y)
+print("Subtraction:", x - y)
+print("Multiplication:", x * y)
+print("Division:", x / y)
+print("Modulus:", x % y)
+print("Exponent:", x ** y)
+
+# Complex numbers
+c1 = 2 + 3j
+c2 = 1 + 4j
+
+print("\nCOMPLEX OPERATIONS")
+print("Addition:", c1 + c2)
+print("Subtraction:", c1 - c2)
+print("Multiplication:", c1 * c2)
+print("Division:", c1 / c2)
+print("Exponent:", c1 ** 2)
+
+# Note: Modulus (%) is not supported for complex numbers
